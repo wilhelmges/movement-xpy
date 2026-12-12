@@ -1,0 +1,14 @@
+src/movement_xpy/5depdata
+tmp
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.idea
+
+# Virtual environments
+.venv
